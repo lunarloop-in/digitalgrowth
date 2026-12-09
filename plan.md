@@ -1,7 +1,7 @@
 # Product Requirements Document (PRD): Local Social Media Marketing Agency Website
 
 ## 1. Project Overview & Objective
-- **Project Name:** Local Social Media Management Agency Web Presence (Placeholder Brand: *LocalPulse Media* — update with actual agency name).
+- **Project Name:** Local Social Media Management Agency Web Presence (Placeholder Brand: *digitalgrowth* — update with actual agency name).
 - **Business Focus:** A B2B digital marketing agency specializing exclusively in **local social media management** (e.g., Instagram, Facebook, TikTok, Google Business Profile optimization, local community engagement, and short-form local content creation) for brick-and-mortar and regional service businesses.
 - **Primary Conversion Goal:** Drive qualified local business owners to **Book a Discovery Call**.
 - **Target Audience:** Local business owners, franchise operators, and regional managers (restaurants, clinics, salons, home services, retail boutiques) who lack the time or expertise to maintain an active, revenue-generating social media presence.
