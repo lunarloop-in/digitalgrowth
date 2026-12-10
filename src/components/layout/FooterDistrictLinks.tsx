@@ -40,8 +40,8 @@ export function FooterDistrictLinks() {
   };
 
   return (
-    <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-      <span className="mr-1 inline-flex min-h-[44px] items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-neutral-400">
+    <div className="flex flex-wrap items-center gap-x-4 gap-y-0.5 sm:gap-x-3 sm:gap-y-2">
+      <span className="mr-1 inline-flex basis-full items-center gap-1.5 pb-1 text-[11px] font-semibold uppercase tracking-wider text-neutral-400 sm:basis-auto sm:min-h-[44px] sm:pb-0">
         <MapPin className="h-3.5 w-3.5 text-[#F3B94C]" aria-hidden="true" />
         <span>6+ Districts</span>
       </span>
@@ -57,7 +57,7 @@ export function FooterDistrictLinks() {
             <Link
               href={href}
               onClick={(event) => handleDistrictClick(event, district)}
-              className="group inline-flex min-h-[44px] items-center rounded-xs text-xs font-medium text-[#FAF8F5]/85 transition-colors duration-200 hover:text-[#F3B94C] active:translate-y-[1px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3B94C] sm:text-sm"
+              className="group inline-flex min-h-[38px] items-center rounded-xs text-xs font-medium text-[#FAF8F5]/85 transition-colors duration-200 hover:text-[#F3B94C] active:translate-y-[1px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3B94C] sm:min-h-[44px] sm:text-sm"
             >
               <span className="inline-flex items-center gap-1 border-b border-white/20 pb-0.5 transition-colors duration-200 group-hover:border-[#F3B94C]">
                 <span>{district.label}</span>
@@ -68,7 +68,7 @@ export function FooterDistrictLinks() {
               </span>
             </Link>
             {!isLast ? (
-              <span className="select-none text-[#F3B94C]/70" aria-hidden="true">
+              <span className="hidden select-none text-[#F3B94C]/70 sm:inline" aria-hidden="true">
                 •
               </span>
             ) : null}

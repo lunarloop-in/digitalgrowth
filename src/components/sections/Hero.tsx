@@ -156,12 +156,12 @@ export function Hero() {
                 </div>
 
                 {/* Bento Container */}
-                <div className="space-y-3.5 rounded-3xl border border-foreground/12 bg-white/70 p-3.5 sm:p-4 shadow-[0_24px_50px_-28px_rgba(24,23,21,0.22)] backdrop-blur-xs">
-                  <div className="grid grid-cols-12 gap-3.5">
+                <div className="space-y-3 rounded-3xl border border-foreground/12 bg-white/70 p-3 shadow-[0_24px_50px_-28px_rgba(24,23,21,0.22)] backdrop-blur-xs sm:space-y-3.5 sm:p-4">
+                  <div className="grid grid-cols-12 gap-3 sm:gap-3.5">
                     {/* Main Feature Card: On-Site Video Production */}
                     <div className="col-span-12 sm:col-span-6">
                       <TiltCard maxTiltDeg={4}>
-                        <div className="relative h-full min-h-[300px] overflow-hidden rounded-2xl border border-foreground/15 bg-surface shadow-sm sm:min-h-[388px]">
+                        <div className="relative h-full min-h-[260px] overflow-hidden rounded-2xl border border-foreground/15 bg-surface shadow-sm sm:min-h-[388px]">
                           <Image
                             src="/images/hero-creator-venue.jpg"
                             alt="Smiling female social media creator holding a smartphone stabilizer filming behind the counter at a bustling neighborhood cafe"
@@ -250,15 +250,15 @@ export function Hero() {
                       </TiltCard>
 
                       {/* Metrics & Performance Card */}
-                      <div className="flex flex-1 flex-col justify-between gap-2.5 rounded-2xl border border-neutral-200/80 bg-white/90 p-3 shadow-xs sm:gap-3 sm:p-4">
+                      <div className="flex flex-1 flex-col justify-between gap-2 rounded-2xl border border-neutral-200/80 bg-white/90 p-2.5 shadow-xs sm:gap-3 sm:p-4">
                         {/* Card Header */}
-                        <div className="flex items-center justify-between gap-1.5 sm:gap-2">
+                        <div className="flex items-center justify-between gap-1 sm:gap-2">
                           <div className="flex min-w-0 items-center gap-1 sm:gap-1.5">
                             <MapPin
-                              className="h-3.5 w-3.5 shrink-0 text-emerald-600"
+                              className="h-3 w-3 shrink-0 text-emerald-600 sm:h-3.5 sm:w-3.5"
                               aria-hidden="true"
                             />
-                            <span className="truncate text-[11px] font-medium text-neutral-500 sm:text-xs">
+                            <span className="whitespace-nowrap text-[11px] font-medium text-neutral-500 sm:text-xs">
                               Maps Intent
                             </span>
                           </div>
@@ -269,8 +269,8 @@ export function Hero() {
 
                         {/* Primary KPI Row */}
                         <div className="flex flex-col gap-1.5 sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-between sm:gap-2">
-                          <div className="flex flex-wrap items-baseline gap-x-1.5 whitespace-nowrap">
-                            <span className="font-display text-xl font-bold tracking-tight text-neutral-950 tabular-nums sm:text-2xl">
+                          <div className="flex flex-col gap-0.5 sm:flex-row sm:flex-wrap sm:items-baseline sm:gap-x-1.5">
+                            <span className="font-display text-xl font-bold leading-none tracking-tight text-neutral-950 tabular-nums sm:text-2xl sm:leading-tight">
                               +218
                             </span>
                             <span className="text-[11px] font-medium text-neutral-600 sm:text-xs">
@@ -283,7 +283,7 @@ export function Hero() {
                             viewBox="0 0 80 32"
                             fill="none"
                             aria-hidden="true"
-                            className="h-7 w-16 shrink-0 sm:h-8 sm:w-20"
+                            className="h-7 w-20 shrink-0 sm:h-8 sm:w-20"
                           >
                             <defs>
                               <linearGradient
@@ -327,13 +327,18 @@ export function Hero() {
                   </div>
 
                   {/* Bottom Activity Ticker / Proof Strip */}
-                  <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-foreground/12 bg-white px-4 py-2.5 text-xs">
-                    <span className="inline-flex items-center gap-2 font-semibold text-foreground">
-                      <span className="relative flex h-2.5 w-2.5" aria-hidden="true">
+                  <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-foreground/12 bg-white px-3.5 py-2.5 text-xs sm:px-4">
+                    <span className="inline-flex items-start gap-2 font-semibold leading-snug text-foreground sm:items-center">
+                      <span
+                        className="relative mt-1 flex h-2.5 w-2.5 shrink-0 sm:mt-0"
+                        aria-hidden="true"
+                      >
                         <span className="absolute inline-flex h-full w-full motion-safe:animate-ping rounded-full bg-emerald-400 opacity-75" />
                         <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500" />
                       </span>
-                      Content Funnel Active &mdash; 48 localized bookings converted this month
+                      <span>
+                        Content Funnel Active &mdash; 48 localized bookings converted this month
+                      </span>
                     </span>
                   </div>
                 </div>

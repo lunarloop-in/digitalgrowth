@@ -144,37 +144,37 @@ export function LocalResultsShowcase() {
                         </div>
 
                         {/* 3-Column KPI Bento Footer */}
-                        <div className="mt-3 grid grid-cols-3 gap-2 sm:gap-2.5">
-                          <div className="flex flex-col justify-between rounded-xl border border-neutral-900/12 bg-[#FAF8F5] p-2.5 sm:p-3">
+                        <div className="mt-3 grid grid-cols-3 gap-1.5 min-[390px]:gap-2 sm:gap-2.5">
+                          <div className="flex flex-col justify-between rounded-xl border border-neutral-900/12 bg-[#FAF8F5] p-2 sm:p-3">
                             <p className="text-[10px] font-medium text-neutral-500 sm:text-[11px]">
                               Local Reach
                             </p>
                             <p className="mt-1 font-display text-base font-bold tracking-tight text-neutral-950 tabular-nums sm:text-xl">
                               {study.mockStats.reach.value}
                             </p>
-                            <p className="text-[11px] font-medium text-neutral-700 sm:text-xs">
+                            <p className="text-[10px] font-medium leading-tight text-neutral-700 sm:text-xs">
                               {study.mockStats.reach.label}
                             </p>
                           </div>
-                          <div className="flex flex-col justify-between rounded-xl border border-neutral-900/12 bg-[#FAF8F5] p-2.5 sm:p-3">
+                          <div className="flex flex-col justify-between rounded-xl border border-neutral-900/12 bg-[#FAF8F5] p-2 sm:p-3">
                             <p className="text-[10px] font-medium text-neutral-500 sm:text-[11px]">
                               Profile Intent
                             </p>
                             <p className="mt-1 font-display text-base font-bold tracking-tight text-neutral-950 tabular-nums sm:text-xl">
                               {study.mockStats.visits.value}
                             </p>
-                            <p className="text-[11px] font-medium text-neutral-700 sm:text-xs">
+                            <p className="text-[10px] font-medium leading-tight text-neutral-700 sm:text-xs">
                               {study.mockStats.visits.label}
                             </p>
                           </div>
-                          <div className="flex flex-col justify-between rounded-xl border border-neutral-900/15 bg-[#D7ECE7]/55 p-2.5 sm:p-3">
+                          <div className="flex flex-col justify-between rounded-xl border border-neutral-900/15 bg-[#D7ECE7]/55 p-2 sm:p-3">
                             <p className="text-[10px] font-semibold text-emerald-900/75 sm:text-[11px]">
                               Conversions
                             </p>
                             <p className="mt-1 font-display text-base font-bold tracking-tight text-emerald-950 tabular-nums sm:text-xl">
                               {study.mockStats.bookings.value}
                             </p>
-                            <p className="text-[11px] font-semibold text-emerald-900 sm:text-xs">
+                            <p className="text-[10px] font-semibold leading-tight text-emerald-900 sm:text-xs">
                               {study.mockStats.bookings.label}
                             </p>
                           </div>

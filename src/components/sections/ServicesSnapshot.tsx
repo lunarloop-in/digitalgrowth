@@ -35,10 +35,10 @@ export function ServicesSnapshot() {
           <div className="lg:col-span-6">
             <Reveal>
               <TiltCard maxTiltDeg={5}>
-                <div className="rounded-3xl border border-neutral-900 bg-white p-5 shadow-[5px_5px_0px_#141413] sm:p-7">
+                <div className="rounded-3xl border border-neutral-900 bg-white p-4 shadow-[5px_5px_0px_#141413] sm:p-7">
                   {/* Top Header */}
-                  <div className="flex items-center justify-between gap-3 border-b border-neutral-200/80 pb-4">
-                    <div className="flex items-center gap-3">
+                  <div className="flex items-center justify-between gap-2.5 border-b border-neutral-200/80 pb-4 sm:gap-3">
+                    <div className="flex items-center gap-2.5 sm:gap-3">
                       <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-neutral-900 bg-amber">
                         <Compass className="h-4.5 w-4.5 text-neutral-900" aria-hidden="true" />
                       </span>
@@ -47,7 +47,8 @@ export function ServicesSnapshot() {
                           Multi-District Coverage
                         </p>
                         <p className="text-xs text-neutral-600">
-                          On-site local creator network &bull; 6 active zones
+                          On-site local creator network &bull;{" "}
+                          <span className="whitespace-nowrap">6 active zones</span>
                         </p>
                       </div>
                     </div>
@@ -65,13 +66,13 @@ export function ServicesSnapshot() {
                     {DISTRICT_HUBS.map((hub) => (
                       <div
                         key={hub.name}
-                        className={`rounded-2xl border border-neutral-900/80 ${hub.tone} p-3 transition-transform duration-200 hover:-translate-y-0.5 sm:p-3.5`}
+                        className={`rounded-2xl border border-neutral-900/80 ${hub.tone} p-2.5 transition-transform duration-200 hover:-translate-y-0.5 min-[390px]:p-3 sm:p-3.5`}
                       >
                         <div className="flex items-center gap-1.5 text-xs font-bold text-neutral-900">
                           <MapPin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                           <span>{hub.name}</span>
                         </div>
-                        <p className="mt-2 font-display text-sm font-extrabold text-neutral-900">
+                        <p className="mt-2 font-display text-xs font-extrabold text-neutral-900 min-[390px]:text-[13px] sm:text-sm">
                           {hub.lift}
                         </p>
                       </div>

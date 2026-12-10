@@ -642,7 +642,7 @@ export function BookingSection() {
                           aria-invalid={Boolean(errors.businessType)}
                           className={cn("h-11", AMBER_FIELD_OVERRIDE)}
                         >
-                          <SelectValue placeholder="What kind of local business do you run?" />
+                          <SelectValue placeholder="Select business category" />
                         </SelectTrigger>
                         <SelectContent>
                           {BUSINESS_TYPE_OPTIONS.map((category) => (
@@ -676,7 +676,7 @@ export function BookingSection() {
                         placeholder="@yourbusiness — e.g. Looking for more weekday bookings and consistent Reels without filming ourselves."
                         value={formData.notes}
                         onChange={(e) => updateField("notes", e.target.value)}
-                        className={cn("min-h-[96px]", AMBER_FIELD_OVERRIDE)}
+                        className={cn("min-h-[128px] sm:min-h-[104px]", AMBER_FIELD_OVERRIDE)}
                       />
                     </div>
 
