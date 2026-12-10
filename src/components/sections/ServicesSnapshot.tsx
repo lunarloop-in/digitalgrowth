@@ -28,14 +28,14 @@ const FILLED_SEGMENTS = 11;
  */
 export function ServicesSnapshot() {
   return (
-    <section className="border-y border-foreground bg-amber py-14 lg:py-16">
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+    <section className="border-y border-foreground bg-amber py-12 sm:py-14 lg:py-16">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
           {/* Left Interactive 3D Multi-District Coverage Dashboard */}
           <div className="lg:col-span-6">
             <Reveal>
               <TiltCard maxTiltDeg={5}>
-                <div className="rounded-3xl border border-neutral-900 bg-white p-6 shadow-[5px_5px_0px_#141413] sm:p-7">
+                <div className="rounded-3xl border border-neutral-900 bg-white p-5 shadow-[5px_5px_0px_#141413] sm:p-7">
                   {/* Top Header */}
                   <div className="flex items-center justify-between gap-3 border-b border-neutral-200/80 pb-4">
                     <div className="flex items-center gap-3">
@@ -61,11 +61,11 @@ export function ServicesSnapshot() {
                   </div>
 
                   {/* 2x2 District Metric Tiles */}
-                  <div className="mt-5 grid grid-cols-2 gap-3">
+                  <div className="mt-5 grid grid-cols-2 gap-2.5 sm:gap-3">
                     {DISTRICT_HUBS.map((hub) => (
                       <div
                         key={hub.name}
-                        className={`rounded-2xl border border-neutral-900/80 ${hub.tone} p-3.5 transition-transform duration-200 hover:-translate-y-0.5`}
+                        className={`rounded-2xl border border-neutral-900/80 ${hub.tone} p-3 transition-transform duration-200 hover:-translate-y-0.5 sm:p-3.5`}
                       >
                         <div className="flex items-center gap-1.5 text-xs font-bold text-neutral-900">
                           <MapPin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
@@ -179,7 +179,7 @@ export function ServicesSnapshot() {
 
             <Reveal delay={0.28}>
               <div className="mt-6">
-                <Button asChild size="lg">
+                <Button asChild size="lg" className="w-full justify-center sm:w-auto">
                   <Link href="/services">
                     Explore Monthly Packages &amp; Services
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

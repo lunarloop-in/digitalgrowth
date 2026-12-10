@@ -66,7 +66,7 @@ export default function ServicesPage() {
             </Reveal>
 
             <Reveal delay={0.06}>
-              <h1 className="font-display text-4xl font-extrabold tracking-tight text-foreground sm:text-5xl">
+              <h1 className="font-display text-3xl font-extrabold leading-[1.1] tracking-tight text-foreground sm:text-4xl lg:text-5xl">
                 Everything Your Business Needs to Own the Local Feed
               </h1>
             </Reveal>
@@ -79,16 +79,26 @@ export default function ServicesPage() {
             </Reveal>
 
             <Reveal delay={0.18}>
-              <div className="flex flex-wrap items-center justify-center gap-3.5 pt-2">
-                <MagneticButton>
-                  <Button asChild variant="amber" size="lg">
+              <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
+                <MagneticButton className="w-full sm:w-auto">
+                  <Button
+                    asChild
+                    variant="amber"
+                    size="lg"
+                    className="w-full justify-center sm:w-auto"
+                  >
                     <Link href="/#book-call">
                       Book a Discovery Call
                       <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                     </Link>
                   </Button>
                 </MagneticButton>
-                <Button asChild variant="outline" size="lg">
+                <Button
+                  asChild
+                  variant="outline"
+                  size="lg"
+                  className="w-full justify-center sm:w-auto"
+                >
                   <Link href="#how-it-works">See Our 3-Step Process</Link>
                 </Button>
               </div>
@@ -98,15 +108,15 @@ export default function ServicesPage() {
       </section>
 
       {/* Core Service Pillars */}
-      <section className="bg-background py-16 sm:py-20">
+      <section className="bg-background py-12 sm:py-16 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-8 lg:grid-cols-2">
+          <div className="grid gap-6 md:grid-cols-2 lg:gap-8">
             {DETAILED_SERVICES.map((service, index) => (
               <Reveal key={service.id} delay={index * 0.06}>
                 <TiltCard maxTiltDeg={4}>
                   <article
                     className={cn(
-                      "flex h-full flex-col justify-between rounded-3xl border border-foreground p-7 sm:p-8 editorial-card-offset",
+                      "flex h-full flex-col justify-between rounded-3xl border border-foreground p-5 sm:p-7 lg:p-8 editorial-card-offset",
                       SERVICE_SURFACE_STYLES[service.accentBg]
                     )}
                   >
@@ -147,11 +157,11 @@ export default function ServicesPage() {
                       </div>
                     </div>
 
-                    <div className="mt-6 flex flex-wrap items-center justify-between gap-3 pt-2">
+                    <div className="mt-6 flex flex-col items-start justify-between gap-3 pt-2 sm:flex-row sm:flex-wrap sm:items-center">
                       <span className="text-xs font-bold text-foreground">
                         {service.outcomeMetric}
                       </span>
-                      <Button asChild size="sm">
+                      <Button asChild size="sm" className="w-full justify-center sm:w-auto">
                         <Link href="/#book-call">
                           Include in My Plan
                           <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />

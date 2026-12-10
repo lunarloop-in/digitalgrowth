@@ -9,7 +9,7 @@ import { FooterDistrictLinks } from "@/components/layout/FooterDistrictLinks";
 export function Footer() {
   return (
     <footer className="bg-dark-band text-dark-band-foreground border-t border-white/10">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
+      <div className="mx-auto max-w-7xl px-4 pt-12 pb-10 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid gap-10 md:grid-cols-12">
           {/* Brand Column */}
           <div className="md:col-span-5 space-y-4">
@@ -51,16 +51,19 @@ export function Footer() {
             <h2 className="font-display text-xs font-bold uppercase tracking-wider text-background/60">
               Agency
             </h2>
-            <ul className="space-y-2.5 text-sm">
+            <ul className="space-y-1 text-sm">
               <li>
-                <Link href="/" className="text-background/85 transition-colors hover:text-amber">
+                <Link
+                  href="/"
+                  className="inline-flex min-h-[44px] items-center text-background/85 transition-colors hover:text-amber"
+                >
                   Home
                 </Link>
               </li>
               <li>
                 <Link
                   href="/services"
-                  className="text-background/85 transition-colors hover:text-amber"
+                  className="inline-flex min-h-[44px] items-center text-background/85 transition-colors hover:text-amber"
                 >
                   Services
                 </Link>
@@ -68,7 +71,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/about"
-                  className="text-background/85 transition-colors hover:text-amber"
+                  className="inline-flex min-h-[44px] items-center text-background/85 transition-colors hover:text-amber"
                 >
                   About Us
                 </Link>
@@ -76,7 +79,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/#book-call"
-                  className="inline-flex items-center gap-1 font-semibold text-amber transition-colors hover:text-peach"
+                  className="inline-flex min-h-[44px] items-center gap-1 whitespace-nowrap font-semibold text-amber transition-colors hover:text-peach"
                 >
                   Book a Discovery Call
                   <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -91,15 +94,15 @@ export function Footer() {
               Service Areas & Contact
             </h2>
             <FooterDistrictLinks />
-            <div className="space-y-2 pt-1 text-sm text-background/80">
+            <div className="space-y-1 pt-1 text-sm text-background/80">
               <a
                 href={`mailto:${AGENCY_BRAND.email}`}
-                className="flex items-center gap-2 transition-colors hover:text-amber"
+                className="flex min-h-[44px] items-center gap-2 transition-colors hover:text-amber"
               >
                 <Mail className="h-4 w-4 text-teal shrink-0" aria-hidden="true" />
                 <span>{AGENCY_BRAND.email}</span>
               </a>
-              <p className="flex items-center gap-2">
+              <p className="flex min-h-[44px] items-center gap-2">
                 <Phone className="h-4 w-4 text-peach shrink-0" aria-hidden="true" />
                 <span>{AGENCY_BRAND.phone}</span>
               </p>
@@ -110,11 +113,11 @@ export function Footer() {
         {/* Bottom Copyright Bar */}
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-background/60 sm:flex-row sm:items-center">
           <p>&copy; 2026 {AGENCY_BRAND.name}. Built for local &amp; regional businesses.</p>
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3">
             <Link
               href="/#book-call"
               aria-label="Follow us on Instagram"
-              className="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 text-background/75 transition-colors hover:border-amber hover:text-amber"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-background/75 transition-colors hover:border-amber hover:text-amber"
             >
               <svg
                 viewBox="0 0 24 24"
@@ -134,7 +137,7 @@ export function Footer() {
             <Link
               href="/#book-call"
               aria-label="Connect on LinkedIn"
-              className="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 text-background/75 transition-colors hover:border-amber hover:text-amber"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-background/75 transition-colors hover:border-amber hover:text-amber"
             >
               <svg
                 viewBox="0 0 24 24"

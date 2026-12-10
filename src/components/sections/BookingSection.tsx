@@ -128,7 +128,7 @@ const DISCOVERY_TAKEAWAYS = [
 ] as const;
 
 const AMBER_FIELD_OVERRIDE =
-  "rounded-xl border border-neutral-900/25 bg-white/95 px-3.5 py-2.5 text-sm text-neutral-950 placeholder:text-neutral-400 shadow-none focus:border-neutral-900 focus:shadow-none focus:ring-2 focus:ring-neutral-900/15 data-[state=open]:shadow-none data-[state=open]:border-neutral-900";
+  "rounded-xl border border-neutral-900/25 bg-white/95 px-3.5 py-2.5 text-base text-neutral-950 placeholder:text-neutral-400 shadow-none focus:border-neutral-900 focus:shadow-none focus:ring-2 focus:ring-neutral-900/15 data-[state=open]:shadow-none data-[state=open]:border-neutral-900 sm:text-sm";
 
 function resolveDistrictOption(raw: string | null | undefined): string | null {
   if (!raw) {
@@ -273,10 +273,10 @@ export function BookingSection() {
   return (
     <section
       id="book-call"
-      className="scroll-mt-20 border-b border-neutral-900 bg-[#FAF8F5] py-16 lg:py-20"
+      className="scroll-mt-20 border-b border-neutral-900 bg-[#FAF8F5] py-12 sm:py-16 lg:py-20"
     >
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Discovery Call Expectations & Direct Contact */}
           <div className="space-y-6 lg:col-span-5">
             <Reveal>
@@ -361,7 +361,7 @@ export function BookingSection() {
           {/* Right Column: Golden-Amber Booking Form Card */}
           <div className="lg:col-span-7">
             <Reveal delay={0.1}>
-              <div className="rounded-3xl border border-neutral-900 bg-[#F3B94C] p-6 shadow-[6px_6px_0px_#141413] sm:p-8">
+              <div className="rounded-3xl border border-neutral-900 bg-[#F3B94C] p-5 shadow-[6px_6px_0px_#141413] sm:p-8">
                 {submittedBooking ? (
                   <div
                     className="space-y-6 rounded-2xl border border-neutral-900/15 bg-white/95 p-6 text-center sm:text-left"
@@ -458,7 +458,7 @@ export function BookingSection() {
                               onClick={() => updateField("preferredDay", day.label)}
                               aria-pressed={selected}
                               className={cn(
-                                "rounded-xl border px-3 py-2.5 text-left transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900",
+                                "min-h-[44px] rounded-xl border px-3 py-2.5 text-left transition-all active:translate-y-[1px] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900",
                                 selected
                                   ? "border-neutral-900 bg-[#141413] text-white shadow-[2px_2px_0px_rgba(255,255,255,0.45)]"
                                   : "border-neutral-900/25 bg-white/85 text-neutral-950 hover:bg-white"
@@ -491,7 +491,7 @@ export function BookingSection() {
                               onClick={() => updateField("preferredTime", slot)}
                               aria-pressed={selected}
                               className={cn(
-                                "rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-all cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900",
+                                "min-h-[44px] rounded-full border px-4 py-2 text-xs font-semibold transition-all active:translate-y-[1px] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 sm:min-h-[40px] sm:px-3.5 sm:py-1.5",
                                 selected
                                   ? "border-neutral-900 bg-[#141413] text-white"
                                   : "border-neutral-900/25 bg-white/85 text-neutral-900 hover:bg-white"
@@ -685,7 +685,7 @@ export function BookingSection() {
                       <MagneticButton className="w-full sm:w-auto">
                         <button
                           type="submit"
-                          className="group inline-flex w-full items-center justify-center gap-2 rounded-full border border-neutral-900 bg-[#141413] px-7 py-3.5 text-sm font-bold text-white shadow-[3px_3px_0px_#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:bg-neutral-800 active:translate-x-[1px] active:translate-y-[1px] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 sm:w-auto"
+                          className="group inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full border border-neutral-900 bg-[#141413] px-7 py-3.5 text-sm font-bold text-white shadow-[3px_3px_0px_#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:bg-neutral-800 active:translate-x-[1px] active:translate-y-[1px] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 sm:w-auto"
                         >
                           <span>Confirm 15-Min Discovery Call</span>
                           <ArrowUpRight

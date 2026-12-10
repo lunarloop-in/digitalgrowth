@@ -37,11 +37,11 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 w-full border-b border-border bg-background/90 backdrop-blur-md">
-      <div className="mx-auto flex h-[74px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-[74px] max-w-7xl items-center justify-between gap-2 px-4 sm:gap-4 sm:px-5 lg:gap-8 lg:px-8">
         {/* Left: Agency Brand Mark */}
         <Link
           href="/"
-          className="group flex items-center gap-2.5 rounded-full py-1 pr-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground"
+          className="group flex min-h-[44px] shrink-0 items-center gap-2.5 rounded-full py-1 pr-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground"
         >
           <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-foreground bg-amber editorial-card-offset-sm transition-transform duration-200 group-hover:-translate-y-0.5">
             <svg
@@ -74,7 +74,7 @@ export function Navbar() {
         {/* Center: Desktop Pill Nav */}
         <nav
           aria-label="Primary navigation"
-          className="hidden items-center gap-1 rounded-full border border-border bg-surface/80 p-1 md:flex"
+          className="hidden shrink-0 items-center gap-1 rounded-full border border-border bg-surface/80 p-1 md:flex"
         >
           {NAV_ITEMS.map((item) => {
             const isActive = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
@@ -85,7 +85,7 @@ export function Navbar() {
                 href={item.href}
                 aria-current={isActive ? "page" : undefined}
                 className={cn(
-                  "rounded-full px-4 py-1.5 text-sm font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground",
+                  "whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground lg:px-4",
                   isActive
                     ? "bg-foreground text-background shadow-xs"
                     : "text-ink-muted hover:bg-surface-muted hover:text-foreground"
@@ -98,9 +98,9 @@ export function Navbar() {
         </nav>
 
         {/* Right: Primary Conversion CTA + Mobile Trigger */}
-        <div className="flex items-center gap-2.5">
+        <div className="flex shrink-0 items-center gap-2">
           <MagneticButton className="hidden sm:inline-flex">
-            <Button asChild size="sm" className="h-10 px-5 text-xs sm:text-sm">
+            <Button asChild size="default" className="h-11 px-4 text-xs lg:px-5 lg:text-sm">
               <Link href="/#book-call" onClick={handleBookingClick}>
                 Book a Discovery Call
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -109,7 +109,7 @@ export function Navbar() {
           </MagneticButton>
 
           {/* Compact visible CTA on extra-small screens */}
-          <Button asChild size="sm" className="h-9 px-3.5 text-xs sm:hidden">
+          <Button asChild size="default" className="h-11 px-3.5 text-xs sm:hidden">
             <Link href="/#book-call" onClick={handleBookingClick}>
               Book Call
             </Link>
@@ -122,13 +122,13 @@ export function Navbar() {
                 variant="outline"
                 size="icon"
                 aria-label="Open navigation menu"
-                className="h-9 w-9 md:hidden"
+                className="h-11 w-11 rounded-xl border border-neutral-900 bg-white shadow-[2px_2px_0px_#141413] hover:bg-surface-muted hover:shadow-[3px_3px_0px_#141413] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none md:hidden"
               >
-                <Menu className="h-4 w-4" aria-hidden="true" />
+                <Menu className="h-5 w-5" aria-hidden="true" />
               </Button>
             </SheetTrigger>
-            <SheetContent>
-              <SheetHeader className="pb-6 border-b border-border">
+            <SheetContent className="flex h-full flex-col">
+              <SheetHeader className="border-b border-border pb-6">
                 <SheetTitle className="flex items-center gap-2">
                   <Sparkles className="h-4 w-4 text-foreground" aria-hidden="true" />
                   {AGENCY_BRAND.name}
@@ -136,7 +136,7 @@ export function Navbar() {
                 <SheetDescription>{AGENCY_BRAND.districtsSummary}</SheetDescription>
               </SheetHeader>
 
-              <nav aria-label="Mobile navigation" className="mt-6 flex flex-col gap-2">
+              <nav aria-label="Mobile navigation" className="mt-6 flex flex-col gap-2.5">
                 {NAV_ITEMS.map((item) => {
                   const isActive =
                     item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
@@ -148,7 +148,7 @@ export function Navbar() {
                       onClick={() => setMobileOpen(false)}
                       aria-current={isActive ? "page" : undefined}
                       className={cn(
-                        "flex items-center justify-between rounded-xl px-4 py-3 font-display text-base font-semibold transition-colors",
+                        "flex min-h-[48px] items-center justify-between rounded-xl px-4 py-3 font-display text-base font-semibold transition-colors active:translate-y-[1px]",
                         isActive
                           ? "border border-foreground bg-amber text-foreground editorial-card-offset-sm"
                           : "border border-transparent text-foreground hover:bg-surface-muted"
@@ -161,11 +161,11 @@ export function Navbar() {
                 })}
               </nav>
 
-              <div className="mt-auto pt-6 border-t border-border">
+              <div className="mt-auto border-t border-border pt-6">
                 <p className="mb-3 text-xs font-medium text-ink-muted">
                   Ready for consistent local growth without filming it yourself?
                 </p>
-                <Button asChild variant="amber" className="w-full">
+                <Button asChild variant="amber" size="lg" className="w-full">
                   <Link href="/#book-call" onClick={handleBookingClick}>
                     Book a Discovery Call
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

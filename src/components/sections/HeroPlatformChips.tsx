@@ -88,7 +88,7 @@ export function HeroPlatformChips() {
             onClick={() => setSelected((prev) => (prev === platform.id ? null : platform.id))}
             aria-pressed={isActive}
             className={cn(
-              "inline-flex h-8 items-center gap-1.5 rounded-full border px-3 text-xs font-medium transition-colors duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground",
+              "inline-flex min-h-[44px] items-center gap-1.5 rounded-full border px-3.5 text-xs font-medium transition-all duration-200 active:translate-y-[1px] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground sm:min-h-[36px] sm:px-3",
               isActive
                 ? "border-neutral-900 bg-neutral-900 text-white shadow-2xs"
                 : "border-neutral-200/90 bg-white/80 text-neutral-700 shadow-2xs backdrop-blur-sm hover:border-neutral-300 hover:bg-white"

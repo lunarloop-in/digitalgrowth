@@ -36,7 +36,7 @@ function renderPillarIcon(iconName: ValuePillar["iconName"]) {
  */
 export function ValueProps() {
   return (
-    <section className="bg-background py-14 sm:py-18 lg:py-20">
+    <section className="bg-background py-12 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <div className="mx-auto max-w-2xl text-center lg:max-w-3xl">
@@ -53,7 +53,7 @@ export function ValueProps() {
           </div>
         </Reveal>
 
-        <div className="relative mx-auto mt-9 flex max-w-5xl flex-col md:grid md:grid-cols-3 md:gap-11">
+        <div className="relative mx-auto mt-9 flex max-w-5xl flex-col md:grid md:grid-cols-3 md:gap-7 lg:gap-11">
           {CORE_VALUE_PILLARS.map((pillar, index) => {
             const hasNext = index < CORE_VALUE_PILLARS.length - 1;
             return (
@@ -63,16 +63,16 @@ export function ValueProps() {
                     <TiltCard maxTiltDeg={5}>
                       <article
                         className={cn(
-                          "flex h-full flex-col justify-between rounded-2xl border border-neutral-900 p-6 shadow-[4px_4px_0px_#141413] transition-colors duration-200",
+                          "flex h-full flex-col justify-between rounded-2xl border border-neutral-900 p-5 shadow-[4px_4px_0px_#141413] transition-colors duration-200 lg:p-6",
                           ACCENT_CARD_STYLES[pillar.accentBg]
                         )}
                       >
                         <div>
-                          <div className="mb-4 flex items-center justify-between gap-3">
+                          <div className="mb-4 flex items-center justify-between gap-2">
                             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-neutral-900 bg-white shadow-2xs">
                               {renderPillarIcon(pillar.iconName)}
                             </div>
-                            <span className="text-[11px] font-bold uppercase tracking-[0.14em] text-neutral-900/70">
+                            <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-neutral-900/70 lg:tracking-[0.14em]">
                               {pillar.kicker}
                             </span>
                           </div>
@@ -103,7 +103,7 @@ export function ValueProps() {
                   {hasNext ? (
                     <div
                       aria-hidden="true"
-                      className="absolute top-1/2 left-full z-20 hidden w-11 -translate-y-1/2 items-center justify-center md:flex"
+                      className="absolute top-1/2 left-full z-20 hidden -translate-y-1/2 items-center justify-center md:flex md:w-7 lg:w-11"
                     >
                       <div className="relative flex h-[1.5px] w-full items-center justify-center bg-neutral-900/35">
                         <span className="flex h-6.5 w-6.5 shrink-0 items-center justify-center rounded-full bg-[#141413] text-[#FAF8F5] transition-transform duration-200 group-hover:translate-x-0.5">
@@ -131,7 +131,12 @@ export function ValueProps() {
 
         <Reveal delay={0.18}>
           <div className="flex justify-center">
-            <Button asChild variant="outline" size="lg" className="group mt-9">
+            <Button
+              asChild
+              variant="outline"
+              size="lg"
+              className="group mt-9 w-full justify-center sm:w-auto"
+            >
               <Link href="/services">
                 <span>See Full Service Breakdown</span>
                 <ArrowRight

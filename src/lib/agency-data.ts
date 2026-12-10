@@ -131,37 +131,39 @@ export const DISTRICT_PARTNERS: ClientCategoryLogo[] = [
     name: "ALDER & BEAN",
     category: "Specialty Cafe",
     district: "Northside",
-    wordmarkClassName: "font-serif italic text-lg tracking-wide",
+    wordmarkClassName: "font-serif italic text-base tracking-wide sm:text-lg",
   },
   {
     name: "CRESTVIEW DENTAL",
     category: "Healthcare Clinic",
     district: "Oakridge",
-    wordmarkClassName: "font-sans font-extrabold text-sm tracking-[0.16em] uppercase",
+    wordmarkClassName:
+      "font-sans font-extrabold text-xs tracking-[0.14em] uppercase sm:text-sm sm:tracking-[0.16em]",
   },
   {
     name: "forma pilates",
     category: "Boutique Fitness",
     district: "Midtown",
-    wordmarkClassName: "font-sans font-light text-xl tracking-tight lowercase",
+    wordmarkClassName: "font-sans font-light text-lg tracking-tight lowercase sm:text-xl",
   },
   {
     name: "Harbor Hearth",
     category: "Hospitality",
     district: "Waterfront",
-    wordmarkClassName: "font-serif font-semibold text-lg tracking-tight",
+    wordmarkClassName: "font-serif font-semibold text-base tracking-tight sm:text-lg",
   },
   {
     name: "LUMEN ATELIER",
     category: "Salon & Spa",
     district: "West End",
-    wordmarkClassName: "font-sans font-medium text-sm tracking-[0.24em] uppercase",
+    wordmarkClassName:
+      "font-sans font-medium text-xs tracking-[0.2em] uppercase sm:text-sm sm:tracking-[0.24em]",
   },
   {
     name: "Summit Craft Co.",
     category: "Home Services",
     district: "South Valley",
-    wordmarkClassName: "font-mono font-bold text-base tracking-tight",
+    wordmarkClassName: "font-mono font-bold text-sm tracking-tight sm:text-base",
   },
 ];
 

@@ -11,10 +11,10 @@ import { Button } from "@/components/ui/button";
 
 function WrittenReviewCard({ item }: { item: TestimonialItem }) {
   return (
-    <article className="rounded-2xl border border-neutral-900 bg-white p-6 shadow-[4px_4px_0px_#141413] transition-transform duration-200 hover:-translate-y-0.5">
+    <article className="rounded-2xl border border-neutral-900 bg-white p-5 shadow-[4px_4px_0px_#141413] transition-transform duration-200 hover:-translate-y-0.5 sm:p-6">
       {/* Top Author Row */}
       <div className="mb-4 flex items-start justify-between gap-3">
-        <div className="flex items-center gap-3">
+        <div className="flex min-w-0 flex-1 items-center gap-3">
           <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full border border-neutral-900/15 bg-surface-muted">
             <Image
               src={item.imageSrc}
@@ -80,7 +80,7 @@ function VideoStoryCard({
       type="button"
       onClick={() => onSelect(item)}
       aria-label={`Play client story from ${item.clientName}, ${item.businessType}`}
-      className="group relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-neutral-900 text-left shadow-[4px_4px_0px_#141413] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2"
+      className="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-neutral-900 text-left shadow-[4px_4px_0px_#141413] transition-all duration-150 active:translate-x-[2px] active:translate-y-[2px] active:shadow-[1px_1px_0px_#141413] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 sm:aspect-[4/5]"
     >
       <Image
         src={item.imageSrc}
@@ -95,7 +95,7 @@ function VideoStoryCard({
       />
 
       {/* Top-Left Frosted Glass Play Button */}
-      <div className="absolute left-4 top-4 flex h-10 w-10 items-center justify-center rounded-full border border-white/40 bg-white/25 text-white backdrop-blur-md transition-transform duration-200 group-hover:scale-110">
+      <div className="absolute left-4 top-4 flex h-11 w-11 items-center justify-center rounded-full border border-white/40 bg-white/25 text-white backdrop-blur-md transition-transform duration-200 group-hover:scale-110">
         <Play className="ml-0.5 h-4 w-4 fill-current" aria-hidden="true" />
       </div>
 
@@ -142,7 +142,7 @@ export function Testimonials() {
     <div className="flex flex-col items-center text-center">
       <Link
         href="#book-call"
-        className="group inline-flex items-center gap-2 rounded-full border border-neutral-900 bg-[#F3B94C] px-7 py-3.5 text-sm font-bold text-neutral-950 shadow-[4px_4px_0px_#141413] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#141413] active:translate-x-[2px] active:translate-y-[2px] active:shadow-[1px_1px_0px_#141413] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2"
+        className="group inline-flex min-h-[48px] w-full items-center justify-center gap-2 whitespace-nowrap rounded-full border border-neutral-900 bg-[#F3B94C] px-7 py-3.5 text-sm font-bold text-neutral-950 shadow-[4px_4px_0px_#141413] transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_#141413] active:translate-x-[2px] active:translate-y-[2px] active:shadow-[1px_1px_0px_#141413] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2 sm:w-auto lg:px-5 lg:text-xs xl:px-7 xl:text-sm"
       >
         <span>Get Similar Results in Your District</span>
         <ArrowUpRight
@@ -157,10 +157,10 @@ export function Testimonials() {
   );
 
   return (
-    <section className="border-y border-neutral-900 bg-[#B6D9D2] px-6 py-16 lg:py-20">
+    <section className="border-y border-neutral-900 bg-[#B6D9D2] px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-6xl">
         <Reveal>
-          <div className="mb-11 text-center">
+          <div className="mb-8 text-center sm:mb-11">
             <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-neutral-900/75">
               What Our Local Partners Say
             </p>
@@ -170,9 +170,9 @@ export function Testimonials() {
           </div>
         </Reveal>
 
-        <div className="mx-auto grid max-w-6xl grid-cols-1 items-start gap-5 md:grid-cols-2 lg:grid-cols-3 lg:items-stretch">
-          {/* Column 1: Video Card 1 + 2 Text Cards */}
-          <div className="flex flex-col gap-5">
+        <div className="mx-auto grid max-w-6xl grid-cols-1 items-start gap-4 md:grid-cols-2 md:gap-5 lg:grid-cols-3 lg:items-stretch">
+          {/* Column 1: Video Card 1 + Text Card 2 */}
+          <div className="flex flex-col gap-4 md:gap-5">
             {column1.map((item, idx) => (
               <Reveal key={item.id} delay={idx * 0.06}>
                 {renderCard(item)}
@@ -181,7 +181,7 @@ export function Testimonials() {
           </div>
 
           {/* Column 2: 3 Text Cards + Centered Desktop CTA */}
-          <div className="flex flex-col gap-5">
+          <div className="flex flex-col gap-4 md:gap-5">
             {column2.map((item, idx) => (
               <Reveal key={item.id} delay={0.08 + idx * 0.06}>
                 {renderCard(item)}
@@ -192,10 +192,14 @@ export function Testimonials() {
             </div>
           </div>
 
-          {/* Column 3: Text Card + Video Card 6 + Text Card */}
-          <div className="flex flex-col gap-5 md:col-span-2 lg:col-span-1">
+          {/* Column 3: Paired side-by-side on md tablet, vertical stack on mobile & lg desktop */}
+          <div className="flex flex-col gap-4 md:col-span-2 md:grid md:grid-cols-2 md:gap-5 lg:col-span-1 lg:flex lg:flex-col">
             {column3.map((item, idx) => (
-              <Reveal key={item.id} delay={0.14 + idx * 0.06}>
+              <Reveal
+                key={item.id}
+                delay={0.14 + idx * 0.06}
+                className={idx === column3.length - 1 ? "md:col-span-2 lg:col-span-1" : undefined}
+              >
                 {renderCard(item)}
               </Reveal>
             ))}
@@ -233,7 +237,7 @@ export function Testimonials() {
                   </div>
                   <DialogPrimitive.Close
                     aria-label="Close client story"
-                    className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-neutral-200 text-neutral-600 transition-colors hover:bg-neutral-100 hover:text-neutral-900 cursor-pointer"
+                    className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-neutral-200 text-neutral-600 transition-colors hover:bg-neutral-100 hover:text-neutral-900 cursor-pointer"
                   >
                     <X className="h-4 w-4" />
                   </DialogPrimitive.Close>

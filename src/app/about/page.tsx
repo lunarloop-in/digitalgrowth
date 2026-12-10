@@ -43,9 +43,9 @@ export default function AboutPage() {
   return (
     <>
       {/* About Hero & Mission */}
-      <section className="border-b border-border bg-background py-14 sm:py-20">
+      <section className="border-b border-border bg-background py-12 sm:py-16 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid items-center gap-10 lg:grid-cols-12">
+          <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
             <div className="lg:col-span-7 space-y-5">
               <Reveal>
                 <SectionTag variant="mint">
@@ -55,7 +55,7 @@ export default function AboutPage() {
               </Reveal>
 
               <Reveal delay={0.06}>
-                <h1 className="font-display text-4xl font-extrabold tracking-tight text-foreground sm:text-5xl">
+                <h1 className="font-display text-3xl font-extrabold leading-[1.1] tracking-tight text-foreground sm:text-4xl lg:text-5xl">
                   Great Neighborhood Businesses Deserve Better Than Generic Agency Templates
                 </h1>
               </Reveal>
@@ -70,8 +70,13 @@ export default function AboutPage() {
 
               <Reveal delay={0.18}>
                 <div className="pt-1">
-                  <MagneticButton>
-                    <Button asChild variant="amber" size="lg">
+                  <MagneticButton className="w-full sm:w-auto">
+                    <Button
+                      asChild
+                      variant="amber"
+                      size="lg"
+                      className="w-full justify-center sm:w-auto"
+                    >
                       <Link href="/#book-call">
                         Meet Us on a 15-Min Call
                         <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -86,7 +91,7 @@ export default function AboutPage() {
             <div className="lg:col-span-5">
               <Reveal delay={0.12}>
                 <TiltCard maxTiltDeg={5}>
-                  <div className="rounded-3xl border border-foreground bg-peach/80 p-6 sm:p-7 editorial-card-offset space-y-5">
+                  <div className="rounded-3xl border border-foreground bg-peach/80 p-5 sm:p-7 editorial-card-offset space-y-5">
                     <h2 className="font-display text-xl font-extrabold text-foreground">
                       Why National Agencies Fail Local Businesses
                     </h2>
@@ -151,7 +156,7 @@ export default function AboutPage() {
       </section>
 
       {/* Team / Founder Spotlight */}
-      <section className="bg-background py-16 sm:py-20">
+      <section className="bg-background py-12 sm:py-16 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="mx-auto max-w-2xl text-center space-y-2.5">
@@ -164,11 +169,11 @@ export default function AboutPage() {
             </div>
           </Reveal>
 
-          <div className="mt-12 grid gap-6 md:grid-cols-3">
+          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:mt-12 lg:grid-cols-3">
             {TEAM_MEMBERS.map((member, index) => (
               <Reveal key={member.id} delay={index * 0.08}>
                 <TiltCard maxTiltDeg={4}>
-                  <article className="flex h-full flex-col justify-between rounded-3xl border border-foreground bg-surface p-6 sm:p-7 editorial-card-offset">
+                  <article className="flex h-full flex-col justify-between rounded-3xl border border-foreground bg-surface p-5 sm:p-7 editorial-card-offset">
                     <div>
                       <div className="flex items-center gap-4">
                         <div

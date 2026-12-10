@@ -40,8 +40,8 @@ export function FooterDistrictLinks() {
   };
 
   return (
-    <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-      <span className="mr-1 inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-neutral-400">
+    <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+      <span className="mr-1 inline-flex min-h-[44px] items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-neutral-400">
         <MapPin className="h-3.5 w-3.5 text-[#F3B94C]" aria-hidden="true" />
         <span>6+ Districts</span>
       </span>
@@ -57,13 +57,15 @@ export function FooterDistrictLinks() {
             <Link
               href={href}
               onClick={(event) => handleDistrictClick(event, district)}
-              className="group inline-flex items-center gap-1 rounded-xs border-b border-white/20 pb-0.5 text-xs font-medium text-[#FAF8F5]/85 transition-all duration-200 hover:border-[#F3B94C] hover:text-[#F3B94C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3B94C] sm:text-sm"
+              className="group inline-flex min-h-[44px] items-center rounded-xs text-xs font-medium text-[#FAF8F5]/85 transition-colors duration-200 hover:text-[#F3B94C] active:translate-y-[1px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3B94C] sm:text-sm"
             >
-              <span>{district.label}</span>
-              <ArrowUpRight
-                className="h-3 w-3 opacity-50 transition-all duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100"
-                aria-hidden="true"
-              />
+              <span className="inline-flex items-center gap-1 border-b border-white/20 pb-0.5 transition-colors duration-200 group-hover:border-[#F3B94C]">
+                <span>{district.label}</span>
+                <ArrowUpRight
+                  className="h-3 w-3 opacity-50 transition-all duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100"
+                  aria-hidden="true"
+                />
+              </span>
             </Link>
             {!isLast ? (
               <span className="select-none text-[#F3B94C]/70" aria-hidden="true">

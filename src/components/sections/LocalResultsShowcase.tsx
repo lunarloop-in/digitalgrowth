@@ -23,10 +23,10 @@ const CATEGORY_TAG_VARIANT: Record<
  */
 export function LocalResultsShowcase() {
   return (
-    <section className="bg-[#FAF8F5] py-14 sm:py-16 lg:py-20">
-      <div className="mx-auto max-w-6xl px-6">
+    <section className="bg-[#FAF8F5] py-12 sm:py-16 lg:py-20">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <Reveal>
-          <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+          <div className="mb-8 flex flex-col items-start justify-between gap-4 sm:mb-10 sm:flex-row sm:items-end">
             <div className="max-w-xl space-y-2.5">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-neutral-900/75">
                 Local Proof &amp; Results
@@ -35,7 +35,11 @@ export function LocalResultsShowcase() {
                 See How Neighborhood Feeds Turn Into Real Revenue
               </h2>
             </div>
-            <Button asChild variant="outline" className="group shrink-0">
+            <Button
+              asChild
+              variant="outline"
+              className="group w-full shrink-0 justify-center sm:w-auto"
+            >
               <Link href="#book-call">
                 Request Your Local Audit
                 <ArrowUpRight
@@ -47,17 +51,17 @@ export function LocalResultsShowcase() {
           </div>
         </Reveal>
 
-        <div className="space-y-12 lg:space-y-16">
+        <div className="space-y-10 sm:space-y-12 lg:space-y-16">
           {LOCAL_CASE_STUDIES.map((study, index) => {
             const isReversed = index % 2 === 1;
 
             return (
               <Reveal key={study.id} delay={0.05}>
-                <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
+                <div className="grid grid-cols-1 items-center gap-6 lg:grid-cols-12 lg:gap-12">
                   {/* Text Column */}
                   <div
                     className={cn(
-                      "lg:col-span-5 space-y-4",
+                      "order-2 space-y-4 lg:col-span-5",
                       isReversed ? "lg:order-2" : "lg:order-1"
                     )}
                   >
@@ -79,7 +83,12 @@ export function LocalResultsShowcase() {
                     </ul>
 
                     <div className="pt-1">
-                      <Button asChild variant="outline" size="sm" className="group">
+                      <Button
+                        asChild
+                        variant="outline"
+                        size="sm"
+                        className="group w-full justify-center sm:w-auto"
+                      >
                         <Link href="#book-call">
                           Get Similar Results
                           <ArrowUpRight
@@ -92,7 +101,12 @@ export function LocalResultsShowcase() {
                   </div>
 
                   {/* Editorial Showcase Media Card Column */}
-                  <div className={cn("lg:col-span-7", isReversed ? "lg:order-1" : "lg:order-2")}>
+                  <div
+                    className={cn(
+                      "order-1 lg:col-span-7",
+                      isReversed ? "lg:order-1" : "lg:order-2"
+                    )}
+                  >
                     <TiltCard maxTiltDeg={4}>
                       <div className="rounded-3xl border border-neutral-900 bg-white p-3.5 shadow-[4px_4px_0px_#141413] transition-transform duration-300 hover:-translate-y-1">
                         <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-neutral-900/10">
@@ -130,35 +144,37 @@ export function LocalResultsShowcase() {
                         </div>
 
                         {/* 3-Column KPI Bento Footer */}
-                        <div className="mt-3 grid grid-cols-3 gap-2.5">
-                          <div className="flex flex-col justify-between rounded-xl border border-neutral-900/12 bg-[#FAF8F5] p-3">
-                            <p className="text-[11px] font-medium text-neutral-500">Local Reach</p>
-                            <p className="mt-1 font-display text-lg font-bold tracking-tight text-neutral-950 tabular-nums sm:text-xl">
+                        <div className="mt-3 grid grid-cols-3 gap-2 sm:gap-2.5">
+                          <div className="flex flex-col justify-between rounded-xl border border-neutral-900/12 bg-[#FAF8F5] p-2.5 sm:p-3">
+                            <p className="text-[10px] font-medium text-neutral-500 sm:text-[11px]">
+                              Local Reach
+                            </p>
+                            <p className="mt-1 font-display text-base font-bold tracking-tight text-neutral-950 tabular-nums sm:text-xl">
                               {study.mockStats.reach.value}
                             </p>
-                            <p className="text-xs font-medium text-neutral-700">
+                            <p className="text-[11px] font-medium text-neutral-700 sm:text-xs">
                               {study.mockStats.reach.label}
                             </p>
                           </div>
-                          <div className="flex flex-col justify-between rounded-xl border border-neutral-900/12 bg-[#FAF8F5] p-3">
-                            <p className="text-[11px] font-medium text-neutral-500">
+                          <div className="flex flex-col justify-between rounded-xl border border-neutral-900/12 bg-[#FAF8F5] p-2.5 sm:p-3">
+                            <p className="text-[10px] font-medium text-neutral-500 sm:text-[11px]">
                               Profile Intent
                             </p>
-                            <p className="mt-1 font-display text-lg font-bold tracking-tight text-neutral-950 tabular-nums sm:text-xl">
+                            <p className="mt-1 font-display text-base font-bold tracking-tight text-neutral-950 tabular-nums sm:text-xl">
                               {study.mockStats.visits.value}
                             </p>
-                            <p className="text-xs font-medium text-neutral-700">
+                            <p className="text-[11px] font-medium text-neutral-700 sm:text-xs">
                               {study.mockStats.visits.label}
                             </p>
                           </div>
-                          <div className="flex flex-col justify-between rounded-xl border border-neutral-900/15 bg-[#D7ECE7]/55 p-3">
-                            <p className="text-[11px] font-semibold text-emerald-900/75">
+                          <div className="flex flex-col justify-between rounded-xl border border-neutral-900/15 bg-[#D7ECE7]/55 p-2.5 sm:p-3">
+                            <p className="text-[10px] font-semibold text-emerald-900/75 sm:text-[11px]">
                               Conversions
                             </p>
-                            <p className="mt-1 font-display text-lg font-bold tracking-tight text-emerald-950 tabular-nums sm:text-xl">
+                            <p className="mt-1 font-display text-base font-bold tracking-tight text-emerald-950 tabular-nums sm:text-xl">
                               {study.mockStats.bookings.value}
                             </p>
-                            <p className="text-xs font-semibold text-emerald-900">
+                            <p className="text-[11px] font-semibold text-emerald-900 sm:text-xs">
                               {study.mockStats.bookings.label}
                             </p>
                           </div>

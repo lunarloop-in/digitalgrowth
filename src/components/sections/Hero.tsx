@@ -33,27 +33,29 @@ export function Hero() {
       />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
+        <div className="grid grid-cols-1 items-center gap-8 md:gap-10 lg:grid-cols-12 lg:gap-10">
           {/* LEFT COLUMN: Typography & CTA Cluster */}
-          <div className="lg:col-span-6 space-y-6">
+          <div className="space-y-5 sm:space-y-6 lg:col-span-6">
             <Reveal delay={0}>
-              <div className="relative inline-block">
+              <div className="relative inline-block max-w-full">
                 <div
                   aria-hidden="true"
                   className="pointer-events-none absolute -inset-x-4 -inset-y-2 rounded-full bg-gradient-to-r from-emerald-400/15 via-amber-300/20 to-emerald-400/10 blur-xl"
                 />
-                <div className="relative inline-flex items-center gap-2.5 rounded-full border border-white/80 bg-white/55 px-4 py-1.5 text-sm font-medium tracking-tight text-neutral-900 shadow-[0_4px_16px_rgba(0,0,0,0.04),inset_0_1px_0_rgba(255,255,255,0.9)] backdrop-blur-md">
+                <div className="relative inline-flex max-w-full items-center gap-2 rounded-full border border-white/80 bg-white/55 px-3 py-1.5 text-[11px] font-medium tracking-tight text-neutral-900 shadow-[0_4px_16px_rgba(0,0,0,0.04),inset_0_1px_0_rgba(255,255,255,0.9)] backdrop-blur-md sm:gap-2.5 sm:px-4 sm:text-sm">
                   <span
                     className="h-2 w-2 shrink-0 rounded-full bg-emerald-500 ring-4 ring-emerald-500/15"
                     aria-hidden="true"
                   />
-                  <span>Active in 6+ Districts &bull; Local Social Media Management</span>
+                  <span className="leading-snug">
+                    Active in 6+ Districts &bull; Local Social Media Management
+                  </span>
                 </div>
               </div>
             </Reveal>
 
             <Reveal delay={0.06}>
-              <h1 className="font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-foreground sm:text-5xl lg:text-[3.4rem]">
+              <h1 className="font-display text-3xl font-extrabold leading-[1.1] tracking-tight text-foreground sm:text-4xl lg:text-[52px]">
                 Turn Local Scrolls Into{" "}
                 <span className="relative inline-block whitespace-nowrap">
                   <span className="relative z-10">Foot Traffic</span>
@@ -62,7 +64,7 @@ export function Hero() {
                     viewBox="0 0 220 14"
                     fill="none"
                     preserveAspectRatio="none"
-                    className="absolute -bottom-1 left-0 h-3 w-full text-[#F3B94C]"
+                    className="absolute -bottom-1 left-0 h-2.5 w-full text-[#F3B94C] sm:h-3"
                   >
                     <path
                       d="M3 10.5C58 3.5 148 2.5 217 8.5"
@@ -84,12 +86,12 @@ export function Hero() {
             </Reveal>
 
             <Reveal delay={0.18}>
-              <div className="flex flex-wrap items-center gap-3.5 pt-1">
-                <MagneticButton>
+              <div className="flex flex-col gap-3 pt-1 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
+                <MagneticButton className="w-full sm:w-auto">
                   <Button
                     asChild
                     size="lg"
-                    className="border border-foreground bg-[#F3B94C] text-foreground hover:bg-[#e9ad3c] editorial-card-offset-sm hover:shadow-[4px_4px_0_0_#181715]"
+                    className="w-full justify-center border border-foreground bg-[#F3B94C] text-foreground editorial-card-offset-sm hover:bg-[#e9ad3c] hover:shadow-[4px_4px_0_0_#181715] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none sm:w-auto"
                   >
                     <Link href="#book-call">
                       Book a Discovery Call
@@ -98,7 +100,12 @@ export function Hero() {
                   </Button>
                 </MagneticButton>
 
-                <Button asChild variant="outline" size="lg" className="group">
+                <Button
+                  asChild
+                  variant="outline"
+                  size="lg"
+                  className="group w-full justify-center sm:w-auto"
+                >
                   <Link href="/services">
                     Explore Services
                     <ArrowRight
@@ -172,7 +179,7 @@ export function Hero() {
                     {/* Main Feature Card: On-Site Video Production */}
                     <div className="col-span-12 sm:col-span-6">
                       <TiltCard maxTiltDeg={4}>
-                        <div className="relative h-full min-h-[340px] overflow-hidden rounded-2xl border border-foreground/15 bg-surface shadow-sm sm:min-h-[388px]">
+                        <div className="relative h-full min-h-[300px] overflow-hidden rounded-2xl border border-foreground/15 bg-surface shadow-sm sm:min-h-[388px]">
                           <Image
                             src="/images/hero-creator-venue.jpg"
                             alt="Smiling female social media creator holding a smartphone stabilizer filming behind the counter at a bustling neighborhood cafe"
@@ -207,8 +214,8 @@ export function Hero() {
                                 />
                                 48.2K views &bull; Northside
                               </span>
-                              <span className="inline-flex items-center gap-1 rounded-full border border-white/15 bg-white/10 px-2.5 py-0.5 text-xs font-semibold text-emerald-300">
-                                <TrendingUp className="h-3 w-3" aria-hidden="true" />
+                              <span className="inline-flex items-center gap-1 whitespace-nowrap rounded-full border border-white/15 bg-white/10 px-2 py-0.5 text-[11px] font-semibold text-emerald-300 xl:px-2.5 xl:text-xs">
+                                <TrendingUp className="h-3 w-3 shrink-0" aria-hidden="true" />
                                 +140% Foot Traffic
                               </span>
                             </div>
@@ -228,62 +235,63 @@ export function Hero() {
                     </div>
 
                     {/* Right Stack: Client Owner Card + Metrics Widget */}
-                    <div className="col-span-12 flex flex-col justify-between gap-3.5 sm:col-span-6">
+                    <div className="col-span-12 grid grid-cols-1 gap-2.5 min-[360px]:grid-cols-2 sm:col-span-6 sm:flex sm:flex-col sm:justify-between sm:gap-3.5">
                       {/* Client Feature Card: Local Owner Spotlight */}
                       <TiltCard maxTiltDeg={5}>
-                        <div className="overflow-hidden rounded-2xl border border-foreground/15 bg-white shadow-sm">
-                          <div className="relative aspect-[4/3] w-full overflow-hidden">
+                        <div className="flex h-full flex-col overflow-hidden rounded-2xl border border-foreground/15 bg-white shadow-sm">
+                          <div className="relative aspect-[4/3] w-full flex-1 overflow-hidden">
                             <Image
                               src="/images/hero-owner-storefront.jpg"
                               alt="Smiling young Black male local cafe owner in a relaxed mustard-yellow work shirt inside his brick-and-plant storefront"
                               fill
                               preload={true}
-                              sizes="(max-width: 640px) 100vw, 230px"
+                              sizes="(max-width: 640px) 50vw, 230px"
                               className="object-cover object-top"
                             />
-                            <div className="absolute bottom-2.5 left-2.5">
-                              <span className="inline-flex items-center gap-1 rounded-full border border-white/75 bg-white/90 px-2.5 py-0.5 text-[10px] font-bold text-neutral-900 shadow-xs backdrop-blur-sm">
+                            <div className="absolute bottom-2 left-2 sm:bottom-2.5 sm:left-2.5">
+                              <span className="inline-flex items-center gap-1 rounded-full border border-white/75 bg-white/90 px-2 py-0.5 text-[10px] font-bold text-neutral-900 shadow-xs backdrop-blur-sm sm:px-2.5">
                                 <Star
-                                  className="h-3 w-3 fill-amber-400 text-amber-400"
+                                  className="h-2.5 w-2.5 fill-amber-400 text-amber-400 sm:h-3 sm:w-3"
                                   aria-hidden="true"
                                 />
-                                4.9 Google Profile
+                                4.9 Google
+                                <span className="hidden sm:inline">&nbsp;Profile</span>
                               </span>
                             </div>
                           </div>
-                          <div className="flex items-center justify-between border-t border-foreground/10 px-3 py-2.5">
-                            <p className="font-display text-xs font-bold text-foreground">
-                              Client Partner: Northside Caf&eacute;
+                          <div className="flex items-center justify-between border-t border-foreground/10 px-2.5 py-2 sm:px-3 sm:py-2.5">
+                            <p className="truncate font-display text-[11px] font-bold text-foreground sm:text-xs">
+                              Client: Northside Caf&eacute;
                             </p>
                           </div>
                         </div>
                       </TiltCard>
 
                       {/* Metrics & Performance Card */}
-                      <div className="flex flex-1 flex-col justify-between gap-3 rounded-2xl border border-neutral-200/80 bg-white/90 p-4 shadow-xs">
+                      <div className="flex flex-1 flex-col justify-between gap-2.5 rounded-2xl border border-neutral-200/80 bg-white/90 p-3 shadow-xs sm:gap-3 sm:p-4">
                         {/* Card Header */}
-                        <div className="flex items-center justify-between gap-2">
-                          <div className="flex min-w-0 items-center gap-1.5">
+                        <div className="flex items-center justify-between gap-1.5 sm:gap-2">
+                          <div className="flex min-w-0 items-center gap-1 sm:gap-1.5">
                             <MapPin
                               className="h-3.5 w-3.5 shrink-0 text-emerald-600"
                               aria-hidden="true"
                             />
-                            <span className="truncate text-xs font-medium text-neutral-500">
-                              Google Maps Intent
+                            <span className="truncate text-[11px] font-medium text-neutral-500 sm:text-xs">
+                              Maps Intent
                             </span>
                           </div>
-                          <span className="shrink-0 rounded-full bg-emerald-50 px-2 py-0.5 text-[11px] font-semibold text-emerald-700 tabular-nums">
+                          <span className="shrink-0 rounded-full bg-emerald-50 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-700 tabular-nums sm:px-2 sm:text-[11px]">
                             +24%
                           </span>
                         </div>
 
                         {/* Primary KPI Row */}
-                        <div className="flex flex-wrap items-baseline justify-between gap-2">
-                          <div className="flex items-baseline gap-1.5 whitespace-nowrap">
-                            <span className="font-display text-2xl font-bold tracking-tight text-neutral-950 tabular-nums">
+                        <div className="flex flex-col gap-1.5 sm:flex-row sm:flex-wrap sm:items-baseline sm:justify-between sm:gap-2">
+                          <div className="flex flex-wrap items-baseline gap-x-1.5 whitespace-nowrap">
+                            <span className="font-display text-xl font-bold tracking-tight text-neutral-950 tabular-nums sm:text-2xl">
                               +218
                             </span>
-                            <span className="text-xs font-medium text-neutral-600">
+                            <span className="text-[11px] font-medium text-neutral-600 sm:text-xs">
                               Direction Taps
                             </span>
                           </div>
@@ -293,7 +301,7 @@ export function Hero() {
                             viewBox="0 0 80 32"
                             fill="none"
                             aria-hidden="true"
-                            className="h-8 w-20 shrink-0"
+                            className="h-7 w-16 shrink-0 sm:h-8 sm:w-20"
                           >
                             <defs>
                               <linearGradient
@@ -322,8 +330,8 @@ export function Hero() {
                         </div>
 
                         {/* Card Footer */}
-                        <div className="flex items-center justify-between border-t border-neutral-100 pt-2 text-[11px] text-neutral-500">
-                          <span className="truncate tabular-nums">
+                        <div className="flex items-center justify-between border-t border-neutral-100 pt-2 text-[10px] text-neutral-500 sm:text-[11px]">
+                          <span className="leading-tight tabular-nums">
                             This week &bull; Northside &amp; Midtown
                           </span>
                         </div>
