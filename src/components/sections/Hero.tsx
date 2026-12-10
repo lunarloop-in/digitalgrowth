@@ -36,24 +36,6 @@ export function Hero() {
         <div className="grid grid-cols-1 items-center gap-8 md:gap-10 lg:grid-cols-12 lg:gap-10">
           {/* LEFT COLUMN: Typography & CTA Cluster */}
           <div className="space-y-5 sm:space-y-6 lg:col-span-6">
-            <Reveal delay={0}>
-              <div className="relative inline-block max-w-full">
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute -inset-x-4 -inset-y-2 rounded-full bg-gradient-to-r from-emerald-400/15 via-amber-300/20 to-emerald-400/10 blur-xl"
-                />
-                <div className="relative inline-flex max-w-full items-center gap-2 rounded-full border border-white/80 bg-white/55 px-3 py-1.5 text-[11px] font-medium tracking-tight text-neutral-900 shadow-[0_4px_16px_rgba(0,0,0,0.04),inset_0_1px_0_rgba(255,255,255,0.9)] backdrop-blur-md sm:gap-2.5 sm:px-4 sm:text-sm">
-                  <span
-                    className="h-2 w-2 shrink-0 rounded-full bg-emerald-500 ring-4 ring-emerald-500/15"
-                    aria-hidden="true"
-                  />
-                  <span className="leading-snug">
-                    Active in 6+ Districts &bull; Local Social Media Management
-                  </span>
-                </div>
-              </div>
-            </Reveal>
-
             <Reveal delay={0.06}>
               <h1 className="font-display text-3xl font-extrabold leading-[1.1] tracking-tight text-foreground sm:text-4xl lg:text-[52px]">
                 Turn Local Scrolls Into{" "}
